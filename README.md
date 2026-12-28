@@ -14,7 +14,8 @@
             $\textcolor{#87132E}{\textsf{✦ Anyone who uses generative AI willingly, including chatbots.}}$
           <br>  $\textcolor{#87132E}{\textsf{✦ Proshippers/Darkshippers.}}$ <br>
             <sup> $\textcolor{#87132E}{\textsf{(Additionally, DNI if you associate yourself with them willingly.}}$<br> $\textcolor{#87132E}{\textsf{IDGAF whether or not you are one, their ideologies can be very harmful.}}$<br> $\textcolor{#87132E}{\textsf{If you are trying to recover from such, I wish you luck. But please don't talk to or even sit near me.)}}$ </sup><br>
-            $\textcolor{#87132E}{\textsf{✦ Under 17 (Unless I know you already.)}}$
+            $\textcolor{#87132E}{\textsf{✦ Under 16 (Unless I know you already.)}}$
+            <br>
             $\textcolor{#87132E}{\textsf{✦ People who are rude for no reason.}}$ <br>
             <br>
             $\textcolor{#9E233F}{\textsf{〚 More in depth on my straw. 〛}}$ <br>
