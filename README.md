@@ -6,6 +6,7 @@
       <br>
       <a href="https://sanguinesilence.straw.page/nominations"><img src="https://file.garden/aKzMGI-7QmDUaY89/git-rentry%20graphics/onyx/blot_stamp_nom.png" width="20%"></a>
       <br><a href="https://hits.sh/github.com/sanguinesilence/hits/"><img alt="visitors" src="https://hits.sh/github.com/sanguinesilence/hits.svg?label=necks%20bitten&color=2D000A&labelColor=4F0315"/></a>
+            <br> yall don't nominate on @/pt-inferno they just rocked my SHIT in there /ref <img width="536" height="126" alt="image" src="https://github.com/user-attachments/assets/950a74f9-477c-4cd8-8294-490b6dc2b11f" /><br>
       <details>  <summary><img src="https://file.garden/aKzMGI-7QmDUaY89/git-rentry%20graphics/onyx/dniheader.png" width="20%"></summary>
                          <img src=https://file.garden/aKzMGI-7QmDUaY89/m.png width=40%>
             <br>
